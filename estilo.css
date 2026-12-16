@@ -1,0 +1,263 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+
+    /* FUNDO DE CAMPO DE FUTEBOL */
+    background:
+        repeating-linear-gradient(
+            90deg,
+            #14532d 0px,
+            #14532d 120px,
+            #166534 120px,
+            #166534 240px
+        );
+
+    min-height: 100vh;
+}
+
+
+/* CABEÇALHO */
+
+header {
+    background: rgba(0, 0, 0, 0.75);
+}
+
+header h1 {
+    font-size: 3rem;
+    font-weight: 900;
+    letter-spacing: 5px;
+}
+
+header h1 span {
+    color: #facc15;
+}
+
+.subtitle {
+    color: #d1d5db;
+    letter-spacing: 2px;
+}
+
+.header-line {
+    width: 100px;
+    height: 4px;
+    background: #facc15;
+    margin: 20px auto 0;
+    border-radius: 10px;
+}
+
+
+/* TÍTULO DA COLEÇÃO */
+
+.section-title h2 {
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+.section-title p {
+    color: #d1d5db;
+}
+
+
+/* CARDS DOS JOGADORES */
+
+.player-card {
+    background: linear-gradient(
+        145deg,
+        #1e293b,
+        #0f172a
+    );
+
+    border: 2px solid #facc15;
+    border-radius: 22px;
+
+    padding: 12px;
+
+    height: 100%;
+    min-height: 390px;
+
+    display: flex;
+    flex-direction: column;
+
+    text-align: center;
+    overflow: hidden;
+
+    transition: all 0.4s ease;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+
+/* EFEITO AO PASSAR O MOUSE */
+
+.player-card:hover {
+
+    /* TROQUE AS CORES ABAIXO COMO PREFERIR */
+
+    background: linear-gradient(
+        145deg,
+        #854d0e,
+        #422006
+    );
+
+    transform: translateY(-12px) scale(1.03);
+
+    border-color: white;
+
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+}
+
+
+/* TOPO DO CARD */
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.player-number {
+    font-size: 13px;
+    font-weight: bold;
+    color: #facc15;
+}
+
+.player-position {
+    background: #facc15;
+    color: #111827;
+
+    padding: 4px 10px;
+
+    border-radius: 20px;
+
+    font-size: 11px;
+    font-weight: bold;
+}
+
+
+/* ESPAÇO DAS FOTOS */
+
+.player-photo {
+    height: 155px;
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-bottom: 10px;
+
+    flex-shrink: 0;
+}
+
+.player-photo img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+
+    transition: transform 0.4s ease;
+}
+
+
+/* ANIMAÇÃO DAS FOTOS */
+
+.player-card:hover .player-photo img {
+    transform: scale(1.12);
+}
+
+
+/* INFORMAÇÕES DO JOGADOR */
+
+.player-info {
+    margin-top: 5px;
+    flex-grow: 1;
+}
+
+.player-country {
+    color: #facc15;
+
+    font-size: 11px;
+    font-weight: bold;
+
+    letter-spacing: 1px;
+}
+
+.player-info h3 {
+    font-size: 19px;
+    font-weight: 900;
+
+    margin-top: 7px;
+    margin-bottom: 10px;
+
+    color: white;
+}
+
+.player-achievements {
+    font-size: 11px;
+    color: #d1d5db;
+
+    line-height: 1.8;
+
+    margin-bottom: 12px;
+}
+
+
+/* RODAPÉ DOS CARDS */
+
+.card-footer-custom {
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+
+    padding-top: 10px;
+
+    font-size: 9px;
+    font-weight: bold;
+
+    letter-spacing: 1px;
+
+    color: #facc15;
+}
+
+
+/* RODAPÉ DO SITE */
+
+footer {
+    background: rgba(0, 0, 0, 0.8);
+    margin-top: 30px;
+}
+
+footer p {
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 5px;
+}
+
+footer small {
+    color: #facc15;
+    letter-spacing: 2px;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+    header h1 {
+        font-size: 2rem;
+        letter-spacing: 2px;
+    }
+
+    .player-card {
+        min-height: 390px;
+    }
+
+}
